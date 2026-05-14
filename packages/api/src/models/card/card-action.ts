@@ -8,13 +8,14 @@ export type CardActionType =
   | 'downloadFile'
   | 'signin'
   | 'call'
-  | 'invoke';
+  | 'invoke'
+  | 'setCachePolicy';
 
 export type CardAction = {
   /**
    * The type of action implemented by this button. Possible values include: 'openUrl', 'imBack',
    * 'postBack', 'playAudio', 'playVideo', 'showImage', 'downloadFile', 'signin', 'call',
-   * messageBack', 'openApp', 'invoke'
+   * 'invoke', 'setCachePolicy'
    */
   type: CardActionType;
 

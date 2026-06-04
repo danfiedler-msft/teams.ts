@@ -49,7 +49,7 @@ export const createFeedbackActivity = ({
       conversationType: conversation.conversationType || 'personal',
     },
     recipient: invokeRecipient,
-    localTimestamp: new Date(),
+    localTimestamp: new Date().toISOString(),
     locale,
     value: {
       actionName: 'feedback' as const,

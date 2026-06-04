@@ -302,18 +302,8 @@ export class Activity<T extends string = string> implements IActivity<T> {
     return this;
   }
 
-  withTimestamp(value: Date | string) {
-    this.timestamp = value instanceof Date ? value.toISOString() : value;
-    return this;
-  }
-
   withLocale(value: string) {
     this.locale = value;
-    return this;
-  }
-
-  withLocalTimestamp(value: Date | string) {
-    this.localTimestamp = value instanceof Date ? value.toISOString() : value;
     return this;
   }
 
